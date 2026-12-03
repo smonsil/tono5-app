@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6E0FA"/>
+      <stop offset="50%" stop-color="#FDF4EE"/>
+      <stop offset="100%" stop-color="#DDF4EA"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C69C9"/>
+      <stop offset="100%" stop-color="#48A885"/>
+    </linearGradient>
+  </defs>
+  <rect x="24" y="24" width="464" height="464" rx="116" fill="url(#bgGrad)" stroke="#D6CCF2" stroke-width="8"/>
+  <circle cx="256" cy="240" r="138" fill="#FFFFFF" fill-opacity="0.72"/>
+  <g transform="translate(256, 232)" fill="none" stroke="url(#accentGrad)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="-108" y1="0" x2="108" y2="0"/>
+    <rect x="-128" y="-44" width="24" height="88" rx="10" fill="#DDD4FA"/>
+    <rect x="-94" y="-62" width="26" height="124" rx="11" fill="#C9EEDB"/>
+    <rect x="68" y="-62" width="26" height="124" rx="11" fill="#C9EEDB"/>
+    <rect x="104" y="-44" width="24" height="88" rx="10" fill="#DDD4FA"/>
+  </g>
+  <path d="M132 332 L205 332 L235 304 L272 356 L308 322 L380 322" fill="none" stroke="#E08E6D" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="256" y="424" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="44" font-weight="800" fill="#37334A" letter-spacing="2">TONO5</text>
+</svg>

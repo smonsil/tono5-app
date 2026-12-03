@@ -1,0 +1,1392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tono5 — Entrenamiento, Pesos y Medidas</title>
+  <meta name="theme-color" content="#EAE4FC" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Tono5" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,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" />
+  <link rel="apple-touch-icon" sizes="512x512" href="data:image/png;base64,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" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --bg: #FAF7F3;
+      --surface: #FFFFFF;
+      --surface-soft: #F4F0FA;
+      --lavender: #EAE4FC;
+      --lavender-deep: #6C58B8;
+      --mint: #E2F5EC;
+      --mint-deep: #2E8565;
+      --peach: #FDECE4;
+      --peach-deep: #C46B45;
+      --butter: #FCF5D9;
+      --butter-deep: #96771E;
+      --sky: #E5F1FC;
+      --sky-deep: #3B73A8;
+      --rose: #FCE8EF;
+      --rose-deep: #B54D74;
+      --text: #2F2B3E;
+      --muted: #6E6882;
+      --border: #E8E3F2;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --shadow: 0 8px 24px rgba(72, 58, 120, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding-bottom: 48px;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 20px 16px;
+    }
+
+    /* Top App Header */
+    .app-header {
+      background: linear-gradient(135deg, var(--lavender) 0%, var(--peach) 55%, var(--mint) 100%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .app-icon-box {
+      width: 68px;
+      height: 68px;
+      border-radius: 18px;
+      background: #FFFFFF;
+      border: 2px solid rgba(108, 88, 184, 0.22);
+      box-shadow: 0 6px 16px rgba(108, 88, 184, 0.14);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .app-icon-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .brand h1 {
+      font-size: 1.45rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    .brand p {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.85);
+      color: var(--text);
+      border: 1px solid rgba(47, 43, 62, 0.08);
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    button, .btn {
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 9px 13px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: transform 0.12s ease, background 0.15s ease, box-shadow 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    button:hover, .btn:hover {
+      background: var(--surface-soft);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--lavender-deep);
+      color: #FFFFFF;
+      border-color: var(--lavender-deep);
+    }
+
+    .btn-primary:hover {
+      background: #5B47A6;
+    }
+
+    .btn-mint {
+      background: var(--mint);
+      color: var(--mint-deep);
+      border-color: #C4EBD9;
+    }
+
+    .btn-sky {
+      background: var(--sky);
+      color: var(--sky-deep);
+      border-color: #C8E2FA;
+    }
+
+    /* Share Banner */
+    .share-banner {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--lavender-deep);
+      border-radius: var(--radius-md);
+      padding: 14px 18px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .share-banner strong {
+      color: var(--lavender-deep);
+    }
+
+    .share-banner p {
+      font-size: 0.87rem;
+      color: var(--muted);
+      max-width: 780px;
+    }
+
+    /* KPI Summary Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 15px;
+      box-shadow: var(--shadow);
+    }
+
+    .kpi-card.k-lav { background: linear-gradient(180deg, #FFFFFF 0%, #F7F4FE 100%); }
+    .kpi-card.k-mint { background: linear-gradient(180deg, #FFFFFF 0%, #F2FBF7 100%); }
+    .kpi-card.k-peach { background: linear-gradient(180deg, #FFFFFF 0%, #FFF6F2 100%); }
+    .kpi-card.k-rose { background: linear-gradient(180deg, #FFFFFF 0%, #FFF4F8 100%); }
+    .kpi-card.k-sky { background: linear-gradient(180deg, #FFFFFF 0%, #F3F9FF 100%); }
+    .kpi-card.k-butter { background: linear-gradient(180deg, #FFFFFF 0%, #FFFBEB 100%); }
+
+    .kpi-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 5px;
+    }
+
+    .kpi-value {
+      font-size: 1.42rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .kpi-sub {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+
+    /* Day Selector Tabs */
+    .day-tabs {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: 820px) {
+      .day-tabs {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .day-tabs {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .day-tab {
+      text-align: left;
+      padding: 13px 14px;
+      border-radius: var(--radius-md);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: 0 3px 10px rgba(72, 58, 120, 0.04);
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .day-tab.active {
+      background: var(--lavender);
+      border-color: var(--lavender-deep);
+      box-shadow: 0 6px 16px rgba(108, 88, 184, 0.16);
+    }
+
+    .day-tab .d-title {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .day-tab .d-meta {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    /* Two-column Main Layout */
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1.05fr;
+      gap: 20px;
+      align-items: start;
+      margin-bottom: 22px;
+    }
+
+    @media (max-width: 980px) {
+      .main-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .panel-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .panel-header h2 {
+      font-size: 1.15rem;
+      font-weight: 800;
+    }
+
+    .session-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.82rem;
+      margin-top: 6px;
+    }
+
+    .tag-mint {
+      background: var(--mint);
+      color: var(--mint-deep);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+
+    .tag-peach {
+      background: var(--peach);
+      color: var(--peach-deep);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+
+    .tag-sky {
+      background: var(--sky);
+      color: var(--sky-deep);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+
+    /* Exercise Cards */
+    .exercise-card {
+      border: 1px solid var(--border);
+      background: #FCFBFD;
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+
+    .exercise-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .exercise-name {
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .exercise-target {
+      font-size: 0.8rem;
+      font-weight: 700;
+      background: var(--lavender);
+      color: var(--lavender-deep);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .exercise-cue {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-bottom: 12px;
+      background: var(--surface);
+      padding: 9px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px dashed var(--border);
+    }
+
+    .sets-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 10px;
+      font-size: 0.86rem;
+    }
+
+    .sets-table th {
+      text-align: left;
+      font-size: 0.75rem;
+      color: var(--muted);
+      padding: 6px 6px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .sets-table td {
+      padding: 6px 6px;
+      border-bottom: 1px solid #F2EFF8;
+    }
+
+    .input-mini {
+      width: 76px;
+      padding: 6px 8px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.86rem;
+      background: #FFFFFF;
+      color: var(--text);
+    }
+
+    .input-mini:focus {
+      outline: none;
+      border-color: var(--lavender-deep);
+      box-shadow: 0 0 0 3px rgba(108, 88, 184, 0.14);
+    }
+
+    .vol-pill {
+      font-weight: 700;
+      color: var(--mint-deep);
+      background: var(--mint);
+      padding: 3px 8px;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      display: inline-block;
+    }
+
+    .exercise-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 8px;
+      font-size: 0.82rem;
+    }
+
+    .progression-note {
+      font-weight: 600;
+      color: var(--lavender-deep);
+    }
+
+    .btn-sm {
+      padding: 5px 10px;
+      font-size: 0.78rem;
+    }
+
+    /* Body Measurements Tracker Form */
+    .metric-form {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    @media (max-width: 540px) {
+      .metric-form {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .field label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .field input {
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      background: #FFFFFF;
+      color: var(--text);
+    }
+
+    .field input:focus {
+      outline: none;
+      border-color: var(--lavender-deep);
+    }
+
+    .history-list {
+      max-height: 230px;
+      overflow-y: auto;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      margin-top: 10px;
+    }
+
+    .history-row {
+      display: grid;
+      grid-template-columns: 1.05fr 0.85fr 0.85fr 0.85fr 0.85fr auto;
+      gap: 6px;
+      align-items: center;
+      padding: 8px 10px;
+      font-size: 0.8rem;
+      border-bottom: 1px solid #F2EFF8;
+    }
+
+    .history-row:last-child {
+      border-bottom: none;
+    }
+
+    .history-row.head {
+      background: var(--surface-soft);
+      font-weight: 700;
+      color: var(--muted);
+      position: sticky;
+      top: 0;
+    }
+
+    .chart-box {
+      position: relative;
+      height: 270px;
+      margin-top: 14px;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      background: var(--text);
+      color: #FFFFFF;
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      pointer-events: none;
+      z-index: 999;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header with App Icon -->
+    <header class="app-header">
+      <div class="brand">
+        <div class="app-icon-box" title="Icono de la app Tono5">
+          <img src="data:image/png;base64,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" alt="Icono de la app Tono5" />
+        </div>
+        <div>
+          <h1>Tono5 — Entrenamiento &amp; Medidas</h1>
+          <p>5 días/semana · 60 min · Inicio: Lunes 7 de diciembre a las 18:00</p>
+          <div class="badge-row">
+            <span class="pill">🎯 Tonificar y perder peso</span>
+            <span class="pill">📏 Cintura · Cadera · Pecho</span>
+            <span class="pill">💾 Guardado automático</span>
+          </div>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button class="btn-mint" id="btnExport" type="button">⬇️ Exportar JSON</button>
+        <button class="btn-sky" id="btnImport" type="button">⬆️ Importar JSON</button>
+        <input type="file" id="importFileInput" accept=".json,application/json" style="display:none;" />
+        <button id="btnReset" type="button">↺ Datos ejemplo</button>
+      </div>
+    </header>
+
+    <!-- How to install & share with other people -->
+    <section class="share-banner">
+      <div>
+        <p><strong>Cómo usarla como app con icono y compartirla:</strong> Sube esta carpeta a un alojamiento web sencillo (Netlify Drop, GitHub Pages o Vercel) y ábrela en el móvil: pulsa <em>"Añadir a pantalla de inicio"</em> para tener el <strong>icono Tono5</strong> en el teléfono. Usa <strong>Exportar / Importar JSON</strong> para hacer copias de seguridad o pasar tus datos entre dispositivos.</p>
+      </div>
+      <button class="btn-primary btn-sm" id="btnCopyShare" type="button">📋 Copiar guía para compartir</button>
+    </section>
+
+    <!-- KPI Cards -->
+    <section class="kpi-grid">
+      <div class="kpi-card k-lav">
+        <div class="kpi-label">Perímetro de cintura</div>
+        <div class="kpi-value" id="kpiWaist">85,4 cm</div>
+        <div class="kpi-sub" id="kpiWaistDiff">Cambio total: 0,0 cm</div>
+      </div>
+      <div class="kpi-card k-rose">
+        <div class="kpi-label">Perímetro de cadera</div>
+        <div class="kpi-value" id="kpiHip">99,0 cm</div>
+        <div class="kpi-sub" id="kpiHipDiff">Cambio total: 0,0 cm</div>
+      </div>
+      <div class="kpi-card k-sky">
+        <div class="kpi-label">Perímetro de pecho</div>
+        <div class="kpi-value" id="kpiChest">96,0 cm</div>
+        <div class="kpi-sub" id="kpiChestDiff">Cambio total: 0,0 cm</div>
+      </div>
+      <div class="kpi-card k-peach">
+        <div class="kpi-label">Peso corporal</div>
+        <div class="kpi-value" id="kpiWeight">77,9 kg</div>
+        <div class="kpi-sub" id="kpiWeightDiff">Cambio total: 0,0 kg</div>
+      </div>
+      <div class="kpi-card k-mint">
+        <div class="kpi-label">Volumen del día</div>
+        <div class="kpi-value" id="kpiDayVolume">0 kg</div>
+        <div class="kpi-sub" id="kpiDaySets">0 series completadas</div>
+      </div>
+      <div class="kpi-card k-butter">
+        <div class="kpi-label">Próxima sesión</div>
+        <div class="kpi-value" id="kpiNextSession">Lun 7 dic · 18:00</div>
+        <div class="kpi-sub">60 min · RIR 1–2</div>
+      </div>
+    </section>
+
+    <!-- 5 Training Days Selector -->
+    <nav class="day-tabs" id="dayTabs" aria-label="Días de entrenamiento"></nav>
+
+    <!-- Main Grid: Daily Workout & Body Measurements -->
+    <div class="main-grid">
+      <!-- Left: Workout & Sets/Weights -->
+      <section class="panel">
+        <div class="panel-header">
+          <div>
+            <h2 id="dayTitle">Día 1 — Empuje</h2>
+            <div class="session-meta" id="dayMeta"></div>
+          </div>
+          <div class="field" style="flex-direction: row; align-items: center; gap: 8px;">
+            <label for="sessionDate">Fecha:</label>
+            <input type="date" id="sessionDate" class="input-mini" style="width: 142px;" />
+          </div>
+        </div>
+        <div id="exercisesContainer"></div>
+      </section>
+
+      <!-- Right: Body Measurements Tracker + Chart -->
+      <aside class="panel">
+        <div class="panel-header">
+          <h2>Medidas Corporales y Evolución</h2>
+          <span class="tag-peach">Cintura · Cadera · Pecho · Peso</span>
+        </div>
+
+        <form class="metric-form" id="metricForm">
+          <div class="field">
+            <label for="mDate">Fecha registro</label>
+            <input type="date" id="mDate" required />
+          </div>
+          <div class="field">
+            <label for="mWeight">Peso corporal (kg)</label>
+            <input type="number" step="0.1" min="30" max="250" id="mWeight" placeholder="Ej. 77.6" required />
+          </div>
+          <div class="field">
+            <label for="mWaist">Cintura (cm)</label>
+            <input type="number" step="0.1" min="40" max="200" id="mWaist" placeholder="Ej. 84.5" required />
+          </div>
+          <div class="field">
+            <label for="mHip">Cadera (cm)</label>
+            <input type="number" step="0.1" min="40" max="220" id="mHip" placeholder="Ej. 98.5" required />
+          </div>
+          <div class="field">
+            <label for="mChest">Pecho (cm)</label>
+            <input type="number" step="0.1" min="40" max="220" id="mChest" placeholder="Ej. 95.8" required />
+          </div>
+          <div class="field" style="justify-content: flex-end;">
+            <button type="submit" class="btn-primary" style="justify-content: center;">+ Guardar medidas</button>
+          </div>
+        </form>
+
+        <div class="history-list" id="metricsHistory"></div>
+
+        <div class="chart-box">
+          <canvas id="progressChart"></canvas>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Guardado</div>
+
+  <script>
+    const STORAGE_KEY = "tono5_workout_measures_v2";
+
+    const ROUTINE_DAYS = [
+      {
+        id: "day1",
+        tabLabel: "Lun 7 dic · 18:00",
+        dayName: "Día 1 — Empuje",
+        focus: "Pecho, hombro y tríceps",
+        finisher: "Cierre (48–60 min): 10 min cardio suave/moderado",
+        exercises: [
+          {
+            id: "d1_e1",
+            name: "Press inclinado con mancuernas",
+            target: "3–4 series × 10–12 reps",
+            cue: "Codos a ~45° del torso, pies firmes y bajada controlada sin rebotar abajo.",
+            defaultSets: [
+              { weight: 16, reps: 12, rir: 2 },
+              { weight: 16, reps: 11, rir: 2 },
+              { weight: 16, reps: 10, rir: 1 }
+            ]
+          },
+          {
+            id: "d1_e2",
+            name: "Elevaciones laterales con mancuernas",
+            target: "3–4 series × 12–15 reps",
+            cue: "Ligera flexión fija en codos, sin impulsar con el cuerpo ni encoger hombros.",
+            defaultSets: [
+              { weight: 8, reps: 15, rir: 2 },
+              { weight: 8, reps: 14, rir: 2 },
+              { weight: 8, reps: 14, rir: 1 }
+            ]
+          },
+          {
+            id: "d1_e3",
+            name: "Extensión de tríceps en polea",
+            target: "3 series × 12–15 reps",
+            cue: "Codos pegados a los costados sin adelantarse y subida controlada.",
+            defaultSets: [
+              { weight: 20, reps: 15, rir: 2 },
+              { weight: 20, reps: 14, rir: 1 },
+              { weight: 20, reps: 13, rir: 1 }
+            ]
+          }
+        ]
+      },
+      {
+        id: "day2",
+        tabLabel: "Mar 8 dic · 18:00",
+        dayName: "Día 2 — Tracción",
+        focus: "Espalda y bíceps",
+        finisher: "Cierre (48–60 min): 10 min cardio suave",
+        exercises: [
+          {
+            id: "d2_e1",
+            name: "Jalón al pecho en polea",
+            target: "3–4 series × 10–12 reps",
+            cue: "Baja los hombros antes de tirar, codos hacia abajo y sin balanceo excesivo.",
+            defaultSets: [
+              { weight: 45, reps: 12, rir: 2 },
+              { weight: 45, reps: 11, rir: 2 },
+              { weight: 45, reps: 10, rir: 1 }
+            ]
+          },
+          {
+            id: "d2_e2",
+            name: "Remo en polea baja",
+            target: "3–4 series × 10–12 reps",
+            cue: "Espalda neutra, junta las escápulas al tirar y evita impulsarte con la cintura.",
+            defaultSets: [
+              { weight: 40, reps: 12, rir: 2 },
+              { weight: 40, reps: 12, rir: 1 },
+              { weight: 40, reps: 11, rir: 1 }
+            ]
+          },
+          {
+            id: "d2_e3",
+            name: "Curl de bíceps en polea",
+            target: "3 series × 12–15 reps",
+            cue: "Codos pegados a los costados sin llevarlos hacia delante al subir.",
+            defaultSets: [
+              { weight: 18, reps: 15, rir: 2 },
+              { weight: 18, reps: 14, rir: 1 },
+              { weight: 18, reps: 13, rir: 1 }
+            ]
+          }
+        ]
+      },
+      {
+        id: "day3",
+        tabLabel: "Mié 9 dic · 18:00",
+        dayName: "Día 3 — Pierna y glúteo A + Core",
+        focus: "Cuádriceps, glúteo y core",
+        finisher: "Cierre (48–60 min): 3 series × 30–45 seg plancha abdominal",
+        exercises: [
+          {
+            id: "d3_e1",
+            name: "Sentadilla con barra",
+            target: "3–4 series × 8–12 reps",
+            cue: "Pecho erguido, espalda neutra y rodillas alineadas con tus pies.",
+            defaultSets: [
+              { weight: 60, reps: 10, rir: 2 },
+              { weight: 60, reps: 10, rir: 2 },
+              { weight: 60, reps: 9, rir: 1 }
+            ]
+          },
+          {
+            id: "d3_e2",
+            name: "Extensión de cuádriceps en máquina",
+            target: "3 series × 12–15 reps",
+            cue: "Rodilla alineada con el eje, espalda apoyada y sin tirones bruscos.",
+            defaultSets: [
+              { weight: 35, reps: 15, rir: 2 },
+              { weight: 35, reps: 14, rir: 1 },
+              { weight: 35, reps: 13, rir: 1 }
+            ]
+          },
+          {
+            id: "d3_e3",
+            name: "Hip thrust",
+            target: "3 series × 10–12 reps",
+            cue: "Escápulas en el banco, espinillas casi verticales arriba y sin arquear lumbar.",
+            defaultSets: [
+              { weight: 70, reps: 12, rir: 2 },
+              { weight: 70, reps: 12, rir: 2 },
+              { weight: 70, reps: 11, rir: 1 }
+            ]
+          }
+        ]
+      },
+      {
+        id: "day4",
+        tabLabel: "Jue 10 dic · 18:00",
+        dayName: "Día 4 — Torso completo + Cardio",
+        focus: "Torso y cardio moderado",
+        finisher: "Cierre (42–60 min): 15–20 min cardio moderado",
+        exercises: [
+          {
+            id: "d4_e1",
+            name: "Press inclinado con mancuernas",
+            target: "3 series × 10–12 reps",
+            cue: "Codos a ~45°, bajada lenta y sin rebotar abajo.",
+            defaultSets: [
+              { weight: 16, reps: 11, rir: 2 },
+              { weight: 16, reps: 11, rir: 2 },
+              { weight: 16, reps: 10, rir: 1 }
+            ]
+          },
+          {
+            id: "d4_e2",
+            name: "Jalón al pecho en polea",
+            target: "3 series × 10–12 reps",
+            cue: "Baja hombros antes de tirar y mantén el torso estable.",
+            defaultSets: [
+              { weight: 45, reps: 11, rir: 2 },
+              { weight: 45, reps: 11, rir: 1 },
+              { weight: 45, reps: 10, rir: 1 }
+            ]
+          },
+          {
+            id: "d4_e3",
+            name: "Elevaciones laterales con mancuernas",
+            target: "3 series × 12–15 reps",
+            cue: "Codos ligeramente flexionados y sin encoger hombros hacia las orejas.",
+            defaultSets: [
+              { weight: 8, reps: 15, rir: 2 },
+              { weight: 8, reps: 15, rir: 1 },
+              { weight: 8, reps: 14, rir: 1 }
+            ]
+          }
+        ]
+      },
+      {
+        id: "day5",
+        tabLabel: "Vie 11 dic · 18:00",
+        dayName: "Día 5 — Pierna y glúteo B + Core",
+        focus: "Cadena posterior, glúteo y core",
+        finisher: "Cierre (48–60 min): 3 series × 30–45 seg plancha abdominal",
+        exercises: [
+          {
+            id: "d5_e1",
+            name: "Peso muerto rumano con barra",
+            target: "3–4 series × 10–12 reps",
+            cue: "Cadera atrás, barra pegada a las piernas y espalda neutra.",
+            defaultSets: [
+              { weight: 55, reps: 11, rir: 2 },
+              { weight: 55, reps: 11, rir: 2 },
+              { weight: 55, reps: 10, rir: 1 }
+            ]
+          },
+          {
+            id: "d5_e2",
+            name: "Curl femoral en máquina",
+            target: "3 series × 12–15 reps",
+            cue: "Rodilla alineada con el pivote, espalda apoyada y retorno controlado.",
+            defaultSets: [
+              { weight: 30, reps: 14, rir: 2 },
+              { weight: 30, reps: 14, rir: 1 },
+              { weight: 30, reps: 13, rir: 1 }
+            ]
+          },
+          {
+            id: "d5_e3",
+            name: "Hip thrust",
+            target: "3 series × 12–15 reps",
+            cue: "Aprieta glúteos arriba sin arquear en exceso la zona lumbar.",
+            defaultSets: [
+              { weight: 70, reps: 14, rir: 2 },
+              { weight: 70, reps: 13, rir: 1 },
+              { weight: 70, reps: 12, rir: 1 }
+            ]
+          }
+        ]
+      }
+    ];
+
+    const DAY_DATES = {
+      day1: "2026-12-07",
+      day2: "2026-12-08",
+      day3: "2026-12-09",
+      day4: "2026-12-10",
+      day5: "2026-12-11"
+    };
+
+    function createDefaultState() {
+      const workoutLogs = {};
+      for (const d of ROUTINE_DAYS) {
+        workoutLogs[d.id] = {
+          date: DAY_DATES[d.id],
+          exercises: {}
+        };
+        for (const ex of d.exercises) {
+          workoutLogs[d.id].exercises[ex.id] = ex.defaultSets.map(s => ({ ...s }));
+        }
+      }
+      return {
+        activeDay: "day1",
+        workoutLogs,
+        bodyMetrics: [
+          { date: "2026-12-07", waist: 86.0, hip: 99.6, chest: 96.4, weight: 78.4 },
+          { date: "2026-12-09", waist: 85.7, hip: 99.3, chest: 96.2, weight: 78.1 },
+          { date: "2026-12-11", waist: 85.4, hip: 99.0, chest: 96.0, weight: 77.9 }
+        ]
+      };
+    }
+
+    let state = loadState();
+    let chartInstance = null;
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && parsed.workoutLogs && Array.isArray(parsed.bodyMetrics)) {
+            return parsed;
+          }
+        }
+      } catch (e) {
+        console.warn("No se pudo leer localStorage:", e);
+      }
+      return createDefaultState();
+    }
+
+    function saveState(showToast = true) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        if (showToast) triggerToast("Guardado automáticamente");
+      } catch (e) {
+        console.warn("No se pudo guardar:", e);
+      }
+    }
+
+    let toastTimer = null;
+    function triggerToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 1800);
+    }
+
+    function fmtNum(n, dec = 1) {
+      if (n === null || n === undefined || isNaN(Number(n))) return "—";
+      return Number(n).toLocaleString("es-ES", {
+        minimumFractionDigits: dec,
+        maximumFractionDigits: dec
+      });
+    }
+
+    function renderDayTabs() {
+      const tabsEl = document.getElementById("dayTabs");
+      tabsEl.innerHTML = "";
+      for (const d of ROUTINE_DAYS) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "day-tab" + (state.activeDay === d.id ? " active" : "");
+        btn.innerHTML = `<span class="d-title">${d.dayName}</span><span class="d-meta">${d.tabLabel} · ${d.focus}</span>`;
+        btn.addEventListener("click", () => {
+          state.activeDay = d.id;
+          saveState(false);
+          renderAll();
+        });
+        tabsEl.appendChild(btn);
+      }
+    }
+
+    function getProgressionHint(ex, sets) {
+      if (!sets || sets.length === 0) return "Registra tus series";
+      const targetMax = parseInt(ex.target.split("×")[1]?.split("-")[1] || "12", 10);
+      const allHitTop = sets.every(s => Number(s.reps) >= targetMax);
+      const avgRir = sets.reduce((acc, s) => acc + Number(s.rir || 0), 0) / sets.length;
+      if (allHitTop && avgRir >= 1) {
+        return "✓ Listo para subir ligeramente el peso la próxima sesión";
+      }
+      return "Mantén carga hasta completar el rango alto con RIR 1–2";
+    }
+
+    function renderWorkoutPanel() {
+      const dayObj = ROUTINE_DAYS.find(d => d.id === state.activeDay) || ROUTINE_DAYS[0];
+      const log = state.workoutLogs[dayObj.id];
+
+      document.getElementById("dayTitle").textContent = dayObj.dayName;
+      document.getElementById("dayMeta").innerHTML = `
+        <span class="tag-mint">🕒 60 min (18:00)</span>
+        <span class="tag-sky">${dayObj.focus}</span>
+        <span class="tag-peach">${dayObj.finisher}</span>
+      `;
+
+      const dateInput = document.getElementById("sessionDate");
+      dateInput.value = log.date || DAY_DATES[dayObj.id];
+      dateInput.onchange = () => {
+        log.date = dateInput.value;
+        saveState(true);
+      };
+
+      const container = document.getElementById("exercisesContainer");
+      container.innerHTML = "";
+
+      let dayVolume = 0;
+      let totalSetsCount = 0;
+
+      for (const ex of dayObj.exercises) {
+        const sets = log.exercises[ex.id] || [];
+        let exVol = 0;
+        for (const s of sets) {
+          const v = (Number(s.weight) || 0) * (Number(s.reps) || 0);
+          exVol += v;
+          if ((Number(s.reps) || 0) > 0) totalSetsCount += 1;
+        }
+        dayVolume += exVol;
+
+        const card = document.createElement("div");
+        card.className = "exercise-card";
+
+        let rowsHtml = "";
+        sets.forEach((s, idx) => {
+          const setVol = (Number(s.weight) || 0) * (Number(s.reps) || 0);
+          rowsHtml += `
+            <tr>
+              <td><strong>S${idx + 1}</strong></td>
+              <td><input type="number" step="0.5" min="0" class="input-mini" data-ex="${ex.id}" data-idx="${idx}" data-field="weight" value="${s.weight}" /></td>
+              <td><input type="number" step="1" min="0" class="input-mini" data-ex="${ex.id}" data-idx="${idx}" data-field="reps" value="${s.reps}" /></td>
+              <td><input type="number" step="1" min="0" max="6" class="input-mini" style="width:60px;" data-ex="${ex.id}" data-idx="${idx}" data-field="rir" value="${s.rir}" /></td>
+              <td><span class="vol-pill">${fmtNum(setVol, 0)} kg</span></td>
+            </tr>
+          `;
+        });
+
+        card.innerHTML = `
+          <div class="exercise-top">
+            <div class="exercise-name">${ex.name}</div>
+            <div class="exercise-target">${ex.target}</div>
+          </div>
+          <div class="exercise-cue">💡 ${ex.cue}</div>
+          <table class="sets-table">
+            <thead>
+              <tr>
+                <th>Serie</th>
+                <th>Peso (kg)</th>
+                <th>Reps</th>
+                <th>RIR</th>
+                <th>Volumen</th>
+              </tr>
+            </thead>
+            <tbody>${rowsHtml}</tbody>
+          </table>
+          <div class="exercise-footer">
+            <span class="progression-note">${getProgressionHint(ex, sets)}</span>
+            <div style="display:flex; gap:6px;">
+              <button type="button" class="btn-sm" data-action="add-set" data-ex="${ex.id}">+ Serie</button>
+              <button type="button" class="btn-sm" data-action="remove-set" data-ex="${ex.id}">− Serie</button>
+            </div>
+          </div>
+        `;
+
+        container.appendChild(card);
+      }
+
+      container.querySelectorAll("input[data-ex]").forEach(inp => {
+        inp.addEventListener("input", () => {
+          const exId = inp.getAttribute("data-ex");
+          const idx = Number(inp.getAttribute("data-idx"));
+          const field = inp.getAttribute("data-field");
+          const val = Number(inp.value);
+          log.exercises[exId][idx][field] = isNaN(val) ? 0 : val;
+          saveState(true);
+          renderWorkoutPanel();
+          renderKpis();
+        });
+      });
+
+      container.querySelectorAll("button[data-action='add-set']").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const exId = btn.getAttribute("data-ex");
+          const arr = log.exercises[exId];
+          const last = arr[arr.length - 1] || { weight: 10, reps: 12, rir: 2 };
+          arr.push({ ...last });
+          saveState(true);
+          renderWorkoutPanel();
+          renderKpis();
+        });
+      });
+
+      container.querySelectorAll("button[data-action='remove-set']").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const exId = btn.getAttribute("data-ex");
+          const arr = log.exercises[exId];
+          if (arr.length > 1) {
+            arr.pop();
+            saveState(true);
+            renderWorkoutPanel();
+            renderKpis();
+          }
+        });
+      });
+
+      document.getElementById("kpiDayVolume").textContent = `${fmtNum(dayVolume, 0)} kg`;
+      document.getElementById("kpiDaySets").textContent = `${totalSetsCount} series registradas`;
+      document.getElementById("kpiNextSession").textContent = `${dayObj.tabLabel}`;
+    }
+
+    function renderMetricsAndChart() {
+      const sorted = [...state.bodyMetrics].sort((a, b) => a.date.localeCompare(b.date));
+      const histEl = document.getElementById("metricsHistory");
+
+      let rows = `
+        <div class="history-row head">
+          <span>Fecha</span>
+          <span>Cintura</span>
+          <span>Cadera</span>
+          <span>Pecho</span>
+          <span>Peso</span>
+          <span></span>
+        </div>
+      `;
+
+      sorted.forEach((m, i) => {
+        rows += `
+          <div class="history-row">
+            <span>${m.date}</span>
+            <strong>${fmtNum(m.waist, 1)} cm</strong>
+            <span>${fmtNum(m.hip, 1)} cm</span>
+            <span>${fmtNum(m.chest, 1)} cm</span>
+            <span>${fmtNum(m.weight, 1)} kg</span>
+            <button type="button" class="btn-sm" data-del-metric="${i}" title="Eliminar">✕</button>
+          </div>
+        `;
+      });
+      histEl.innerHTML = rows;
+
+      histEl.querySelectorAll("button[data-del-metric]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const idx = Number(btn.getAttribute("data-del-metric"));
+          const targetItem = sorted[idx];
+          state.bodyMetrics = state.bodyMetrics.filter(item => item !== targetItem);
+          saveState(true);
+          renderMetricsAndChart();
+          renderKpis();
+        });
+      });
+
+      const ctx = document.getElementById("progressChart").getContext("2d");
+      if (chartInstance) {
+        chartInstance.destroy();
+      }
+      chartInstance = new Chart(ctx, {
+        type: "line",
+        data: {
+          labels: sorted.map(m => m.date.slice(5)),
+          datasets: [
+            {
+              label: "Cintura (cm)",
+              data: sorted.map(m => Number(m.waist)),
+              borderColor: "#6C58B8",
+              backgroundColor: "rgba(108, 88, 184, 0.12)",
+              tension: 0.3,
+              fill: true,
+              yAxisID: "y"
+            },
+            {
+              label: "Cadera (cm)",
+              data: sorted.map(m => Number(m.hip)),
+              borderColor: "#B54D74",
+              backgroundColor: "rgba(181, 77, 116, 0.08)",
+              tension: 0.3,
+              fill: false,
+              yAxisID: "y"
+            },
+            {
+              label: "Pecho (cm)",
+              data: sorted.map(m => Number(m.chest)),
+              borderColor: "#3B73A8",
+              backgroundColor: "rgba(59, 115, 168, 0.08)",
+              tension: 0.3,
+              fill: false,
+              yAxisID: "y"
+            },
+            {
+              label: "Peso (kg)",
+              data: sorted.map(m => Number(m.weight)),
+              borderColor: "#2E8565",
+              backgroundColor: "rgba(46, 133, 101, 0.10)",
+              tension: 0.3,
+              borderDash: [5, 4],
+              fill: false,
+              yAxisID: "y1"
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: "top" }
+          },
+          scales: {
+            y: {
+              type: "linear",
+              position: "left",
+              title: { display: true, text: "Perímetros (cm)" }
+            },
+            y1: {
+              type: "linear",
+              position: "right",
+              grid: { drawOnChartArea: false },
+              title: { display: true, text: "Peso (kg)" }
+            }
+          }
+        }
+      });
+    }
+
+    function setKpiDelta(valElId, diffElId, firstVal, latestVal, unit) {
+      if (latestVal === null || latestVal === undefined || isNaN(Number(latestVal))) {
+        document.getElementById(valElId).textContent = `— ${unit}`;
+        document.getElementById(diffElId).textContent = "Sin datos";
+        return;
+      }
+      const diff = Number(latestVal) - Number(firstVal);
+      document.getElementById(valElId).textContent = `${fmtNum(latestVal, 1)} ${unit}`;
+      document.getElementById(diffElId).textContent =
+        `Cambio total: ${diff > 0 ? "+" : ""}${fmtNum(diff, 1)} ${unit}`;
+    }
+
+    function renderKpis() {
+      const sorted = [...state.bodyMetrics].sort((a, b) => a.date.localeCompare(b.date));
+      if (sorted.length > 0) {
+        const first = sorted[0];
+        const latest = sorted[sorted.length - 1];
+        setKpiDelta("kpiWaist", "kpiWaistDiff", first.waist, latest.waist, "cm");
+        setKpiDelta("kpiHip", "kpiHipDiff", first.hip, latest.hip, "cm");
+        setKpiDelta("kpiChest", "kpiChestDiff", first.chest, latest.chest, "cm");
+        setKpiDelta("kpiWeight", "kpiWeightDiff", first.weight, latest.weight, "kg");
+      } else {
+        setKpiDelta("kpiWaist", "kpiWaistDiff", null, null, "cm");
+        setKpiDelta("kpiHip", "kpiHipDiff", null, null, "cm");
+        setKpiDelta("kpiChest", "kpiChestDiff", null, null, "cm");
+        setKpiDelta("kpiWeight", "kpiWeightDiff", null, null, "kg");
+      }
+    }
+
+    document.getElementById("metricForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const dateVal = document.getElementById("mDate").value;
+      const weightVal = parseFloat(document.getElementById("mWeight").value);
+      const waistVal = parseFloat(document.getElementById("mWaist").value);
+      const hipVal = parseFloat(document.getElementById("mHip").value);
+      const chestVal = parseFloat(document.getElementById("mChest").value);
+      if (!dateVal || isNaN(weightVal) || isNaN(waistVal) || isNaN(hipVal) || isNaN(chestVal)) return;
+
+      state.bodyMetrics.push({
+        date: dateVal,
+        weight: weightVal,
+        waist: waistVal,
+        hip: hipVal,
+        chest: chestVal
+      });
+      saveState(true);
+      document.getElementById("mWeight").value = "";
+      document.getElementById("mWaist").value = "";
+      document.getElementById("mHip").value = "";
+      document.getElementById("mChest").value = "";
+      renderMetricsAndChart();
+      renderKpis();
+    });
+
+    document.getElementById("btnExport").addEventListener("click", () => {
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "tono5-entrenamiento-medidas.json";
+      a.click();
+      URL.revokeObjectURL(url);
+      triggerToast("Respaldo JSON descargado");
+    });
+
+    const importFileInput = document.getElementById("importFileInput");
+    document.getElementById("btnImport").addEventListener("click", () => {
+      importFileInput.click();
+    });
+
+    importFileInput.addEventListener("change", (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        try {
+          const imported = JSON.parse(ev.target.result);
+          if (!imported || typeof imported !== "object" || !imported.workoutLogs || !Array.isArray(imported.bodyMetrics)) {
+            triggerToast("El archivo JSON no tiene el formato válido");
+            return;
+          }
+          state = imported;
+          saveState(false);
+          renderAll();
+          triggerToast("Datos importados y restaurados correctamente");
+        } catch (err) {
+          triggerToast("Error al leer el archivo JSON");
+        } finally {
+          importFileInput.value = "";
+        }
+      };
+      reader.readAsText(file);
+    });
+
+    document.getElementById("btnReset").addEventListener("click", () => {
+      state = createDefaultState();
+      saveState(true);
+      renderAll();
+    });
+
+    document.getElementById("btnCopyShare").addEventListener("click", () => {
+      const txt = "App Tono5 (Entrenamiento 5 días + Cintura, Cadera y Pecho): abre el enlace en el móvil y pulsa 'Añadir a pantalla de inicio' para instalar su icono.";
+      navigator.clipboard?.writeText(txt).then(() => {
+        triggerToast("Instrucción para compartir copiada");
+      }).catch(() => {
+        triggerToast("Listo para compartir");
+      });
+    });
+
+    function renderAll() {
+      document.getElementById("mDate").value = DAY_DATES[state.activeDay] || "2026-12-07";
+      renderDayTabs();
+      renderWorkoutPanel();
+      renderMetricsAndChart();
+      renderKpis();
+    }
+
+    renderAll();
+  </script>
+</body>
+</html>
